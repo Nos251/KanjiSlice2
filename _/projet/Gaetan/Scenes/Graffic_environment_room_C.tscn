@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://b5333ndmv6tku"]
+
+[ext_resource type="PackedScene" uid="uid://ccoccebige5q7" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Floor.glb" id="1_updvy"]
+[ext_resource type="PackedScene" uid="uid://bqavc1ldcdog4" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Floor_Tatamis_1.glb" id="2_8kpiy"]
+[ext_resource type="PackedScene" uid="uid://bw8ywhnlilvln" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Floor_Tatamis_2.glb" id="3_fb30p"]
+[ext_resource type="PackedScene" uid="uid://vnb7pu540jvq" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Colomns.glb" id="4_wym3i"]
+[ext_resource type="PackedScene" uid="uid://b08t77jt6hwja" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Roof.glb" id="5_g0yd4"]
+[ext_resource type="PackedScene" uid="uid://b83puh6c7dwlb" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Roof_Beams.glb" id="6_d2tko"]
+[ext_resource type="PackedScene" uid="uid://d0famuehbsr6m" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Wall_East_Facade.glb" id="7_ngvg5"]
+[ext_resource type="PackedScene" uid="uid://dtfdug24isvau" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Wall_East_panels_B.glb" id="8_heaxg"]
+[ext_resource type="PackedScene" uid="uid://sx7xnnjqpciv" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Wall_North_Facade.glb" id="9_0l1ap"]
+[ext_resource type="PackedScene" uid="uid://cu8uapf024vb" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Wall_North_panels_B.glb" id="10_0t1f6"]
+[ext_resource type="PackedScene" uid="uid://dgia3fnqhay3o" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Wall_South_Facade.glb" id="11_4pikk"]
+[ext_resource type="PackedScene" uid="uid://c17jwlecmoa0b" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Wall_South_panels_A.glb" id="12_deypv"]
+[ext_resource type="PackedScene" uid="uid://ri1g4uajam0y" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Wall_South_panels_B.glb" id="13_r4uvk"]
+[ext_resource type="PackedScene" uid="uid://m1hnqa3knehi" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Wall_West_Facade.glb" id="14_b2mrh"]
+[ext_resource type="PackedScene" uid="uid://ckdvcxmjclvd3" path="res://_/projet/JP/Assets/Meshes/Room_C/MSH_C_Wall_West_panels_B.glb" id="15_egdqp"]
+[ext_resource type="PackedScene" uid="uid://c1j33hnfhpf26" path="res://_/projet/JP/Assets/Meshes/Room_C/Room C - Door_Left.glb" id="16_srrqj"]
+[ext_resource type="PackedScene" uid="uid://bhog6uhqnht0x" path="res://_/projet/JP/Assets/Meshes/Room_C/Room C - Door_Right.glb" id="17_qlx6t"]
+
+[node name="RoomC" type="Node3D" unique_id=59457501]
+
+[node name="MSH_C_Floor2" parent="." unique_id=1504228332 instance=ExtResource("1_updvy")]
+
+[node name="MSH_C_Floor_Tatamis_12" parent="." unique_id=783963111 instance=ExtResource("2_8kpiy")]
+
+[node name="MSH_C_Floor_Tatamis_22" parent="." unique_id=398668752 instance=ExtResource("3_fb30p")]
+
+[node name="MSH_C_Colomns2" parent="." unique_id=1378502099 instance=ExtResource("4_wym3i")]
+
+[node name="MSH_C_Roof2" parent="." unique_id=2006391900 instance=ExtResource("5_g0yd4")]
+
+[node name="MSH_C_Roof_Beams2" parent="." unique_id=1907887056 instance=ExtResource("6_d2tko")]
+
+[node name="MSH_C_Wall_East_Facade2" parent="." unique_id=89819468 instance=ExtResource("7_ngvg5")]
+
+[node name="MSH_C_Wall_East_panels_B2" parent="." unique_id=1215216199 instance=ExtResource("8_heaxg")]
+
+[node name="MSH_C_Wall_North_Facade2" parent="." unique_id=2038837604 instance=ExtResource("9_0l1ap")]
+
+[node name="MSH_C_Wall_North_panels_B2" parent="." unique_id=1506059657 instance=ExtResource("10_0t1f6")]
+
+[node name="MSH_C_Wall_South_Facade2" parent="." unique_id=2032345687 instance=ExtResource("11_4pikk")]
+
+[node name="MSH_C_Wall_South_panels_A2" parent="." unique_id=1345767489 instance=ExtResource("12_deypv")]
+
+[node name="MSH_C_Wall_South_panels_B2" parent="." unique_id=305409666 instance=ExtResource("13_r4uvk")]
+
+[node name="MSH_C_Wall_West_Facade2" parent="." unique_id=1844185631 instance=ExtResource("14_b2mrh")]
+
+[node name="MSH_C_Wall_West_panels_B2" parent="." unique_id=1955249620 instance=ExtResource("15_egdqp")]
+
+[node name="Room C - Door_Left2" parent="." unique_id=609830598 instance=ExtResource("16_srrqj")]
+
+[node name="Room C - Door_Right2" parent="." unique_id=456251801 instance=ExtResource("17_qlx6t")]
